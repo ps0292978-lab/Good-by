@@ -1,0 +1,102 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#170d20">
+  <title>Happy Birthday Lily ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="romantic-bg" aria-hidden="true">
+    <span>♥</span><span>✦</span><span>♡</span><span>✧</span><span>♥</span>
+    <span>✦</span><span>♡</span><span>♥</span><span>✧</span><span>♡</span>
+  </div>
+
+  <section id="welcome" class="screen welcome-screen">
+    <div class="welcome-glow">✦</div>
+    <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+    <h1>Hanji Madam,<br>neeche click kijiye ❤️</h1>
+    <p class="subline">Aapke liye ek chhota sa surprise hai...</p>
+    <button id="welcomeBtn" class="pink-button">CLICK HERE ✨</button>
+  </section>
+
+  <section id="heartStage" class="screen heart-screen hidden">
+    <h1 class="heart-title">Happy Birthday Lily ❤️</h1>
+    <canvas id="heartCanvas"></canvas>
+    <p id="heartHint" class="stage-hint">A little heart, made just for you</p>
+    <button id="heartNext" class="pink-button hidden">NEXT SURPRISE ✨</button>
+  </section>
+
+  <section id="specialStage" class="screen special-screen hidden">
+    <div class="special-star">✧</div>
+    <p class="eyebrow">JUST FOR YOU</p>
+    <h1>Your next surprise<br>is waiting...</h1>
+    <button id="specialBtn" class="pink-button">SPECIAL SURPRISE 💗</button>
+  </section>
+
+  <canvas id="scene" aria-label="Animated colorful portrait reveal"></canvas>
+  <div id="terminal" class="terminal" aria-hidden="true">
+    <div class="terminal-title">A LITTLE MAGIC IS HAPPENING...</div>
+    <pre id="terminalText"></pre>
+  </div>
+  <div id="caption" class="caption">A SPECIAL SURPRISE, MADE JUST FOR YOU ❤️</div>
+  <button id="lastSurprise" class="pink-button last-button hidden">LAST SURPRISE 💌</button>
+  <div id="error" class="error" role="status"></div>
+
+  <section id="letterModal" class="letter-modal hidden" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+    <div class="letter-card">
+      <div class="letter-heart">♡</div>
+      <p class="eyebrow">A NOTE FROM THE HEART</p>
+      <h2 id="letterTitle">For Lily</h2>
+      <div id="letterText" class="letter-text">
+
+        <div class="letter-intro">
+          <h3>A Little Note Before Your Birthday Ends... ❤️</h3>
+          <p><em>Before you continue, please take a little time to read this note completely. There are a few things I've genuinely wanted to tell you, and I'd really appreciate it if you read it till the end. ❤️</em></p>
+        </div>
+
+        <div class="letter-divider">♡ ✦ ♡</div>
+
+        <div class="letter-final">
+          <h3>Happy Birthday, Lily! ❤️</h3>
+
+          <p>First of all, wishing you a very Happy Birthday, Lily! ❤️</p>
+
+          <p>I hope this new chapter of your life brings you endless happiness, beautiful memories, success, and everything your heart wishes for. May you always have a reason to smile, and may life always be kind to you.</p>
+
+          <p>I don't really know where to begin, because there are so many things I wanted to say, but perhaps this is the right time to say them.</p>
+
+          <p>I know things haven't always been perfect between us. There were misunderstandings, moments of anger, and things that perhaps I shouldn't have said. If anything I said or did ever hurt you, I'm genuinely sorry. I never wanted to make you uncomfortable or become a reason for your sadness.</p>
+
+          <p>Maybe I overthought some things, cared a little too much, and sometimes couldn't express myself properly. But whatever happened, I never wished anything bad for you.</p>
+
+          <p>You were a special part of my life, and the memories and little moments will always remain somewhere in my heart. I don't regret knowing you, even if things didn't turn out the way I once hoped they would.</p>
+
+          <p>Sometimes, no matter how much you wish for something, life has a different plan. Maybe we were never meant to be together in this lifetime. And I've slowly started accepting that.</p>
+
+          <p><strong>Maybe in this life, we won't get to be together, but somewhere in my heart, I wish that if there's another life after this one, our paths cross again, and this time, we get the chance to be together.</strong> ❤️</p>
+
+          <p>I don't know whether you'll ever understand how much you meant to me, and maybe I don't need you to understand it anymore. I just genuinely want you to be happy, whether I'm a part of your life or not.</p>
+
+          <p>So, this is my final goodbye. Not because I have any hatred or complaints against you, but because sometimes letting go is the only thing left to do.</p>
+
+          <p><strong>Goodbye forever, Lily.</strong> 👋</p>
+
+          <p>Stay happy, stay healthy, keep smiling, and always take care of yourself. Never lose that beautiful smile of yours. I genuinely wish that you achieve everything you've ever dreamed of.</p>
+
+          <p>And once again, <strong>Happy Birthday, Lily!</strong> ❤️</p>
+
+          <p>May you always be blessed with happiness, love, peace, and success.</p>
+
+          <p>Take care of yourself. Goodbye. ❤️</p>
+        </div>
+      </div>
+      <button id="closeLetter" class="pink-button">CLOSE ❤️</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
