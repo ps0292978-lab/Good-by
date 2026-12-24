@@ -13,8 +13,8 @@
 
   // Lily's latest photo
   const photo = new Image();
-  photo.crossOrigin = "anonymous";
-  photo.src = "https://cdn.phototourl.com/anon/2026-12-24-8764e5f4-4ef5-4888-a12b-bc0775e46526.jpg";
+photo.crossOrigin = "anonymous";
+photo.src = "https://cdn.phototourl.com/anon/2026-12-24-6191a261-2c39-47df-91e6-28ae3f91637c.jpg";
 
   let heartPoints = [], heartIndex = 0, heartTimer = null, heartDone = false;
   let W = 0, H = 0, dpr = 1, targets = [], started = false, startTime = 0, raf = 0;
